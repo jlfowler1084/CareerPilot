@@ -1,7 +1,7 @@
 {
   "version": 1,
   "protected_branches": [
-    "main",
+    "master",
     "feature/dashboard-v2"
   ],
   "worktree_pattern": "worktree/<TICKET>-<slug>",
