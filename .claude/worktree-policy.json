@@ -1,7 +1,8 @@
 {
   "version": 1,
   "protected_branches": [
-    "master"
+    "master",
+    "feature/dashboard-v2"
   ],
   "worktree_root": ".worktrees/",
   "allow_bypass_push_env": "ALLOW_MAIN_PUSH",
